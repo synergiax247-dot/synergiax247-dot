@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="200" viewBox="0 0 1100 200" fill="none" role="img" aria-label="14-day delivery process">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101022"/><stop offset="1" stop-color="#09090f"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c7dff"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Arial,sans-serif}
+      .hd{font-size:13px;letter-spacing:.3em;fill:#8b8ca6}
+      .day{font-size:13px;font-weight:700;fill:#c0c1ff}
+      .stp{font-size:15px;font-weight:600;fill:#ffffff}
+      .node{opacity:0}
+      @keyframes pop{0%{opacity:0;transform:scale(0.4)}60%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+      .node{animation:pop .5s cubic-bezier(.16,1,.3,1) forwards;transform-box:fill-box;transform-origin:center}
+      .n1{animation-delay:.5s}.n2{animation-delay:1.1s}.n3{animation-delay:1.7s}.n4{animation-delay:2.3s}
+    </style>
+  </defs>
+  <rect x="2" y="2" width="1096" height="196" rx="20" fill="url(#cg)" stroke="#23233a"/>
+  <rect x="46" y="34" width="44" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="46" y="66" class="t hd">FROM CALL TO LIVE — IN 14 DAYS</text>
+
+  <!-- progress line -->
+  <rect x="120" y="120" width="860" height="4" rx="2" fill="#1c1c2e"/>
+  <rect x="120" y="120" width="0" height="4" rx="2" fill="url(#line)">
+    <animate attributeName="width" from="0" to="860" dur="2.6s" begin="0.4s" fill="freeze"/>
+  </rect>
+
+  <g class="t">
+    <!-- node 1 -->
+    <g class="node n1"><circle cx="120" cy="122" r="11" fill="#7c7dff"/><circle cx="120" cy="122" r="11" fill="none" stroke="#7c7dff" opacity="0.4"><animate attributeName="r" values="11;20;11" dur="2.5s" repeatCount="indefinite"/></circle></g>
+    <text x="120" y="98" text-anchor="middle" class="day">DAY 1</text>
+    <text x="120" y="158" text-anchor="middle" class="stp">Discovery</text>
+
+    <!-- node 2 -->
+    <g class="node n2"><circle cx="406" cy="122" r="11" fill="#9a7bff"/></g>
+    <text x="406" y="98" text-anchor="middle" class="day">DAY 2–5</text>
+    <text x="406" y="158" text-anchor="middle" class="stp">Design</text>
+
+    <!-- node 3 -->
+    <g class="node n3"><circle cx="693" cy="122" r="11" fill="#3ec9c0"/></g>
+    <text x="693" y="98" text-anchor="middle" class="day">DAY 6–12</text>
+    <text x="693" y="158" text-anchor="middle" class="stp">Build</text>
+
+    <!-- node 4 -->
+    <g class="node n4"><circle cx="980" cy="122" r="13" fill="#22c55e"/><circle cx="980" cy="122" r="13" fill="none" stroke="#22c55e" opacity="0.4"><animate attributeName="r" values="13;24;13" dur="2.5s" repeatCount="indefinite"/></circle></g>
+    <text x="980" y="98" text-anchor="middle" class="day" fill="#34d399">DAY 14</text>
+    <text x="980" y="158" text-anchor="middle" class="stp" fill="#34d399">Launch 🚀</text>
+  </g>
+</svg>
