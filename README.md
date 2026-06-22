@@ -10,8 +10,8 @@
 
 <br/>
 
-<a href="https://synergiax.web.app"><img src="https://img.shields.io/badge/🌐_Live_Site-7c7dff?style=for-the-badge&labelColor=0a0a14&logoColor=white"/></a>
-<a href="https://synergiax.web.app/#project"><img src="https://img.shields.io/badge/✦_Start_a_Project-22c55e?style=for-the-badge&labelColor=0a0a14"/></a>
+<a href="https://synergiax-b9b76.web.app"><img src="https://img.shields.io/badge/🌐_Live_Site-7c7dff?style=for-the-badge&labelColor=0a0a14&logoColor=white"/></a>
+<a href="https://synergiax-b9b76.web.app/#project"><img src="https://img.shields.io/badge/✦_Start_a_Project-22c55e?style=for-the-badge&labelColor=0a0a14"/></a>
 <a href="mailto:hello@synergiax.in"><img src="https://img.shields.io/badge/✉_Contact_Us-fb7185?style=for-the-badge&labelColor=0a0a14"/></a>
 <img src="https://komarev.com/ghpvc/?username=synergiax247-dot&label=Profile+views&color=7c7dff&style=for-the-badge"/>
 
@@ -94,7 +94,7 @@ Premium, **mobile-first** websites crafted to match your brand and turn visitors
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=synergiax247-dot&repo=synergiax-website&title_color=c0c1ff&text_color=ffffff&icon_color=b07dff&bg_color=0a0a14&border_color=23233a" alt="SynergiaX website"/>
 </a>
 
-**Our own site → [synergiax.web.app](https://synergiax.web.app)** &nbsp;·&nbsp; source is open above ↑
+**Our own site → [synergiax-b9b76.web.app](https://synergiax-b9b76.web.app)** &nbsp;·&nbsp; source is open above ↑
 
 </div>
 
@@ -129,7 +129,7 @@ Premium, **mobile-first** websites crafted to match your brand and turn visitors
 
 ### 📬 &nbsp;Ready for a website your business deserves?
 
-<a href="https://synergiax.web.app/#project"><img src="https://img.shields.io/badge/✦_START_YOUR_PROJECT-7c7dff?style=for-the-badge&labelColor=0a0a14"/></a>
+<a href="https://synergiax-b9b76.web.app/#project"><img src="https://img.shields.io/badge/✦_START_YOUR_PROJECT-7c7dff?style=for-the-badge&labelColor=0a0a14"/></a>
 <a href="https://www.instagram.com"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
